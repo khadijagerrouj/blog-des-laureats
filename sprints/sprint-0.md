@@ -6,7 +6,7 @@
 - **Sprint :** Sprint 0 — Préparation et conception
 - **Durée prévisionnelle :** 10 jours ouvrés()
 - **Product Owner :** Formateur
-- **Équipe :** Équipe projet
+- **Équipe :** Équipe projet group 1
 - **Dates :** À définir avec le Product Owner
 - **Statut :** En attente de validation
 

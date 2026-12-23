@@ -1,116 +1,65 @@
-# Sprint 1 — Lire un article
+# Sprint 1 — Lecture d'un article publié
 
 ## 1. Informations générales
 
-- **Projet :** Projet File Rouge Mobile
+- **Projet :** Blog des Lauréats
 - **Sprint :** Sprint 1
 - **Niveau d'encadrement :** Découvrir (Imiter)
 - **User Story :** US-01
-- **Epic :** Epic 1
-- **Estimation :** 2 points
+- **Epic :** Lecture & Recherche
+- **Story Points :** 2
 
 ## 2. Sprint Goal
 
-Permettre à un lecteur de consulter un article publié complet afin de découvrir les conseils et les expériences d'un lauréat.
+Permettre à un lecteur de consulter un article publié complet afin de découvrir l'expérience d'un lauréat.
 
-## 3. User Story US-01
+## 3. User Story
 
-En tant que lecteur, je veux lire un article publié complet afin de découvrir les conseils d’un lauréat.
+En tant que lecteur, je veux lire un article publié afin de découvrir l'expérience d'un lauréat.
 
-### Critères d'acceptation
+## 4. Critères d'acceptation
 
-- Le lecteur peut ouvrir un article publié.
-- Le titre de l'article est affiché.
-- Le contenu complet de l'article est affiché.
-- Les informations de l'auteur sont visibles.
-- La date de publication est affichée.
-- Un article non publié ne doit pas être accessible au lecteur.
-- Une page adaptée s'affiche si l'article demandé n'existe pas.
+- CA-01 : Le lecteur peut ouvrir un article depuis son lien.
+- CA-02 : La page affiche le titre, le contenu, l'auteur et la date de publication.
+- CA-03 : Seuls les articles avec le statut `publié` sont visibles.
+- CA-04 : Un article inexistant ou non publié affiche une erreur 404.
+- CA-05 : Le contenu de l'article est affiché correctement.
 
-## 4. Découpage en tâches techniques — GitHub Issues
+## 5. Tâches techniques
 
-### Issue 1 — Conception UML et ADR-01
+| Issue | Domaine | Description |
+|---|---|---|
+| #1 | Conception | Réaliser le diagramme UML et rédiger ADR-01 pour US-01. |
+| #2 | Base de données | Vérifier la table articles et ses relations. |
+| #3 | Back-end | Créer la route et le contrôleur de lecture des articles publiés. |
+| #4 | Front-end | Créer la vue Blade pour afficher un article complet. |
+| #5 | Tests | Tester l'accès aux articles publiés et le blocage des articles non publiés. |
+| #6 | Clôture | Vérifier la DoD, préparer la Review et la Rétrospective. |
 
-**Travail :**
-- Réaliser le diagramme de séquence de US-01.
-- Identifier les interactions entre le lecteur, l'interface, le contrôleur et la base de données.
-- Rédiger ADR-01 pour justifier la décision technique.
+## 6. Messages de commit
 
-**Commit :**
-`docs(sprint-1): add UML diagram and ADR-01 Closes #X`
+- Issue #1 : `docs: add UML and ADR-01 for US-01 Closes #1`
+- Issue #2 : `feat: prepare article database for US-01 Closes #2`
+- Issue #3 : `feat: add published article controller for US-01 Closes #3`
+- Issue #4 : `feat: add article reading view for US-01 Closes #4`
+- Issue #5 : `test: add published article tests for US-01 Closes #5`
+- Issue #6 : `docs: finalize Sprint 1 for US-01 Closes #6`
 
-### Issue 2 — Base de données
+## 7. Definition of Done (DoD)
 
-**Travail :**
-- Vérifier la structure de la table articles.
-- Vérifier les champs nécessaires : titre, contenu, auteur, date de publication et statut.
-- Préparer les données nécessaires pour tester la lecture d'un article.
+Une tâche est terminée lorsque :
 
-**Commit :**
-`feat(database): prepare article data for reading Closes #X`
+- Le travail respecte les critères d'acceptation.
+- Le code respecte les conventions du projet.
+- Les tests nécessaires passent.
+- Les modifications sont enregistrées et poussées sur GitHub.
+- Le commit contient `Closes #X` pour fermer l'Issue correspondante.
+- La documentation nécessaire est mise à jour.
 
-### Issue 3 — Back-end
+## 8. Sprint Review
 
-**Travail :**
-- Créer ArticleController.
-- Récupérer un article à partir de son identifiant.
-- Vérifier que l'article est publié.
-- Gérer le cas où l'article n'existe pas ou n'est pas publié.
+Présenter la fonctionnalité de lecture d'un article publié au Product Owner et vérifier les critères d'acceptation.
 
-**Commit :**
-`feat(backend): implement published article retrieval Closes #X`
+## 9. Rétrospective
 
-### Issue 4 — Front-end
-
-**Travail :**
-- Créer la page de lecture d'un article.
-- Afficher le titre et le contenu complet.
-- Afficher les informations de l'auteur.
-- Afficher la date de publication.
-
-**Commit :**
-`feat(frontend): create article reading page Closes #X`
-
-### Issue 5 — Tests
-
-**Travail :**
-- Tester l'affichage d'un article publié.
-- Tester l'affichage du titre et du contenu.
-- Tester le cas d'un article inexistant.
-- Vérifier qu'un article non publié n'est pas accessible.
-
-**Commit :**
-`test(sprint-1): test published article reading Closes #X`
-
-### Issue 6 — Clôture du Sprint
-
-**Travail :**
-- Vérifier la Definition of Done.
-- Préparer la Sprint Review.
-- Rédiger la rétrospective du Sprint 1.
-- Vérifier que les Issues sont terminées et fermées.
-
-**Commit :**
-`docs(sprint-1): complete sprint review and retrospective Closes #X`
-
-## 5. Definition of Done (DoD)
-
-Le Sprint 1 est terminé lorsque :
-
-- [ ] Le diagramme UML est réalisé.
-- [ ] ADR-01 est rédigé.
-- [ ] La structure de la base de données est vérifiée.
-- [ ] Le Back-end permet de récupérer un article publié.
-- [ ] La page Front-end affiche l'article complet.
-- [ ] Les tests passent correctement.
-- [ ] Les articles non publiés ne sont pas accessibles.
-- [ ] Le code est enregistré et poussé sur GitHub.
-- [ ] Chaque Issue est fermée par son commit avec `Closes #X`.
-- [ ] La Sprint Review est réalisée.
-- [ ] La rétrospective est rédigée.
-
-## 6. Engagement du Sprint
-
-L'équipe s'engage à réaliser les six tâches techniques liées à US-01 pendant le Sprint 1.
-
-Le résultat attendu est une fonctionnalité opérationnelle permettant au lecteur de consulter un article publié dans son intégralité.
+Identifier les points positifs, les difficultés rencontrées et les améliorations à apporter au prochain Sprint.
